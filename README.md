@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey folks, I'm WildPanda74 🍃
 
-<!--
-**WildPanda74/WildPanda74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer. Code and coffee.
 
-Here are some ideas to get you started:
+**Spoken languages:** Conversational Japanese
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Right now:** Learning C++ and Bash; Around Bristol, United Kingdom.
+
+**Things I build with:** Python & Flask, TypeScript, Haskell, Go & PostgreSQL, Swift & iOS, JavaScript & Node.js, Julia
+
+**Beyond code:** Big on notebooks. Weekends are for side projects and long walks.
+
+**About me:** Security engineer · R.
+
+Have a good one!
